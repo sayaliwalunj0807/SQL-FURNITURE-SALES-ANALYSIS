@@ -1,0 +1,86 @@
+SELECT
+1.Show the country name and confirmed cases for all countries.
+
+2.Display the country name, deaths, and recovered cases.
+
+Distinct
+List all the unique WHO regions
+Show the unique recovery rate percentages across countries.
+
+
+order by
+Which country has the highest confirmed cases?
+Sort WHO regions by average weekly increase %
+
+limit
+Display the top 3 countries with the highest deaths
+Show the top 5 countries with the highest  recovery rate
+
+
+where
+Find the top 5 countries (by Confirmed cases) in the Europe region.
+
+BETWEEN
+Show countries where weekly increase % is between 10 and 30, and order them by New cases descending.
+
+IN
+Get the average Death Rate % for countries in regions ('Europe', 'Americas', 'Africa').
+
+LIKE
+Find all countries whose names ends with 'an', and show their Active Rate % and Recovery Rate %.
+
+IS NOT NULL
+Retrieve rows where WHO Region is not missing.
+
+
+INNER JOIN
+Show the top 10 countries with the highest number of confirmed COVID cases along with their total vaccinations.
+
+LEFT JOIN
+List all countries from the covid table and check if they have vaccination data. Show “No Data” when missing.
+
+RIGHT JOIN
+Show countries that have vaccination data but no COVID data in the covid table.
+
+SELF JOIN
+Find countries where the weekly increase % is the same.
+
+
+COUNT
+How many countries are in each WHO Region?
+
+SUM
+What is the total number of deaths per WHO Region?
+
+Average
+Which WHO Region has the highest average recovery rate?
+
+MIN
+Find the country with the minimum active cases in each WHO Region.
+
+MAX
+Which country has the maximum death_rate?
+
+Group by and having
+For each WHO Region, calculate total confirmed, total deaths, and average death_rate.Show only regions where total confirmed > 500,000 AND average death_rate > 3.
+
+Advanced
+String fucntions
+Write a query that displays each country in uppercase, its WHO Region in lowercase, the first three letters of the country as a short code, and a concatenated report saying how many confirmed cases and deaths the country has.
+
+Date functions
+Write a query that extracts the year and month from the vaccination date, calculates how many days have passed since that vaccination date until today, and shows today’s current timestamp along with the vaccination data.
+
+
+Window functions
+Write a query that ranks countries based on the number of confirmed COVID cases. Show the row number of each country, the rank and dense rank for confirmed cases, divide countries into 4 quartiles based on confirmed cases, and also display each country’s confirmed cases along with its rank within its WHO Region.
+
+
+Case when
+Write an SQL query to display each country’s name, confirmed cases, and a new column called Risk_Level based on the following logic:
+If the Death Rate % is greater than 4, label it as 'High'
+If the Death Rate % is between 3 and 4 (inclusive), label it as 'Moderate'
+Otherwise, label it as 'Low'
+
+
+
